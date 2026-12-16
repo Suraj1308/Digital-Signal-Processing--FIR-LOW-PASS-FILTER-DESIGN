@@ -22,7 +22,7 @@ Step 6: Terminate the program.
 
 ## PROGRAM: 
 ```
-% Pradhagini A [212224050031]
+% Suraj Sharma [212224050052]
 
 clc; % clear screen 
 clear all; % clear screen
@@ -45,7 +45,7 @@ plot(w/pi,abs(h),'ms');
 ```
 
 ## OUTPUT:
-<img width="1588" height="927" alt="image" src="https://github.com/user-attachments/assets/e52ab945-f7c2-491d-97e5-bdbae2f90c0b" />
+<img width="691" height="621" alt="image" src="https://github.com/user-attachments/assets/2a80caec-51c4-420a-a269-230bcb57074f" />
 
 ## RESULT:
-<img width="1600" height="768" alt="image" src="https://github.com/user-attachments/assets/5aac28c0-fd64-461a-8b77-448cafe969f5" />
+<img width="1280" height="717" alt="image" src="https://github.com/user-attachments/assets/32e13ad4-4cda-4b98-85cb-1d27813cd706" />
