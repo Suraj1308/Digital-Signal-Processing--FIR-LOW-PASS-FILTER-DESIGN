@@ -1,4 +1,4 @@
-# Digital-Signal-Processing--FIR-LOW-PASS-FILTER-DESIGN
+# Digital-Signal-Processing--FIR-HIGH-PASS-FILTER-DESIGN
 ## AIM:
 To generate design of low pass FIR digital filter using Window.
 
@@ -22,7 +22,6 @@ Step 6: Terminate the program.
 
 ## PROGRAM: 
 ```
-% Pradhagini A [212224050031]
 
 clc; % clear screen 
 clear all; % clear screen
@@ -45,7 +44,7 @@ plot(w/pi,abs(h),'ms');
 ```
 
 ## OUTPUT:
-<img width="1588" height="927" alt="image" src="https://github.com/user-attachments/assets/e52ab945-f7c2-491d-97e5-bdbae2f90c0b" />
+<img width="691" height="621" alt="image" src="https://github.com/user-attachments/assets/3e035e13-fec9-47c9-85ab-e983ecbe51a7" />
+## RESULT
+<img width="1280" height="717" alt="image" src="https://github.com/user-attachments/assets/262b55b3-c53f-48ce-975f-ae5972aa20c8" />
 
-## RESULT:
-<img width="1600" height="768" alt="image" src="https://github.com/user-attachments/assets/5aac28c0-fd64-461a-8b77-448cafe969f5" />
